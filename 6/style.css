@@ -1,0 +1,38 @@
+body {
+    display: flex;
+    font-family: Arial;
+}
+
+
+ul {
+    list-style: none;
+    padding: 0;
+    width: 200px;
+}
+
+li {
+    padding: 10px;
+    cursor: pointer;
+}
+
+
+li::before {
+    content: "🐾 ";
+}
+
+li:hover {
+    background-color: lightgray;
+}
+
+
+#content {
+    margin-left: 30px;
+    height: 300px;
+    overflow: hidden;
+    position: relative;
+}
+
+img {
+    width: 300px;
+    position: relative;
+}
